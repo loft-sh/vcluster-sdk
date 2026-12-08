@@ -1,6 +1,6 @@
 module github.com/loft-sh/vcluster-mydeployment-example
 
-go 1.25.0
+go 1.26.11
 
 require (
 	github.com/loft-sh/vcluster v0.33.1

@@ -37,7 +37,7 @@ deployments:
 dev:
   vcluster:
     imageSelector: "ghcr.io/loft-sh/vcluster-pro"
-    devImage: golang:1.23
+    devImage: golang:1.26.11
     workingDir: /plugins/bootstrap-with-deployment
     container: syncer
     terminal:
