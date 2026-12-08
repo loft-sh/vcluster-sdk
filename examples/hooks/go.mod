@@ -1,6 +1,6 @@
 module github.com/loft-sh/vcluster-pod-hooks
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/loft-sh/vcluster v0.33.1

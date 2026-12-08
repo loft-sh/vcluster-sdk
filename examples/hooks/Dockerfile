@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM golang:1.26.11 AS builder
+FROM golang:1.26.12 AS builder
 
 # Make sure we use go modules
 WORKDIR /vcluster
