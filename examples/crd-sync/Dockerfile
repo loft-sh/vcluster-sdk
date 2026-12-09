@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM golang:1.25 AS builder
+FROM golang:1.26.12 AS builder
 
 # Make sure we use go modules
 WORKDIR /vcluster
@@ -14,7 +14,7 @@ RUN go mod vendor
 RUN CGO_ENABLED=0 GO111MODULE=on go build -mod vendor -o /plugin main.go
 
 # we use alpine for easier debugging
-FROM alpine
+FROM alpine:3.25
 
 # Set root path as working directory
 WORKDIR /

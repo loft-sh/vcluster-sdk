@@ -59,7 +59,7 @@ deployments:
 dev:
   vcluster:
     imageSelector: "ghcr.io/loft-sh/vcluster-pro"
-    devImage: golang:1.23
+    devImage: golang:1.26.12
     workingDir: /plugins/crd-sync
     container: syncer
     terminal:

@@ -1,6 +1,6 @@
 module github.com/loft-sh/vcluster-example
 
-go 1.25.0
+go 1.26.12
 
 require (
 	github.com/ghodss/yaml v1.0.0
